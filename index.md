@@ -9,13 +9,17 @@ No wiki pages written yet — `raw/signalux/` has the sources, nothing has been 
 - [Blog post voice and format rules](wiki/voice/format-guidelines.md): the mandatory structure and line-level rules for every post — Key Takeaways block, no em dashes, answer-first sections, inline citations. v0.4, Nov 28 addendum.
 
 ## topics
-(what to write about: the locked topic bank, the selection/filtering logic — `raw/signalux/content-bank.md`)
+
+- [Topic selection and the locked topic bank](wiki/topics/topic-bank.md): the 90-volume floor, dedup, no-tool-shopping filters, and the current 17-day bank across 9 themes.
 
 ## process
-(how a post gets made, day to day and month to month — `raw/signalux/sop.md`, `raw/signalux/case-study-system.md`)
+
+- [Monthly + daily writing SOP](wiki/process/writing-sop.md): the daily how-to format — seed research, Open SEO validation, topic lock-in, the daily learning-checkpoint-then-draft loop.
+- [SEO case-study SOP](wiki/process/case-study-sop.md): the parallel 15-bootstrapped-companies format — the 10-part template, site-check checklist, 4-step SOP.
 
 ## growth
-(how a published post earns authority after the fact: DR, backlinks, self-link discipline — `raw/signalux/dr-growth-system.md`)
+
+- [Domain Rating growth system](wiki/growth/dr-growth-system.md): the 4-phase plan for growing DR — setup links, niche submissions, the linkable-asset writing engine, gated outreach.
 
 ## structural-models
 (on hold for now)
